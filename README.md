@@ -49,7 +49,7 @@ git clone https://github.com/linmozhu105/WinForm-Halcon.git
 
 ### 2. 把 HALCON 引用指到自己的安装目录
 
-六个工程的 csproj 里，`halcondotnet.dll` 的引用路径写的是开发机上的相对路径：
+各工程的 csproj 里，`halcondotnet.dll` 的引用路径写的是开发机上的相对路径：
 
 ```xml
 <HintPath>..\..\..\..\2.develop\Halcon\HALCON-24.05-Progress\bin\dotnet35\halcondotnet.dll</HintPath>
@@ -61,7 +61,7 @@ git clone https://github.com/linmozhu105/WinForm-Halcon.git
 C:\Program Files\MVTec\HALCON-24.05-Progress\bin\dotnet35\halcondotnet.dll
 ```
 
-六个工程都要改一次。
+七个工程各改一次。
 
 ### 3. 确认平台目标为 x64
 
@@ -109,7 +109,7 @@ C:\Program Files\MVTec\HALCON-24.05-Progress\bin\dotnet35\halcondotnet.dll
 ## 目录结构
 
 ```
-WinFrm-Ha-bister.sln              解决方案（6 个工程）
+WinFrm-Ha-bister.sln              解决方案（7 个工程，其中 6 个可运行）
 LICENSE                           MIT
 README.md
 项目分类说明.md                    六个工程的分类、算子链对比、共性问题
