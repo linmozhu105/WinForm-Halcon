@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37628.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinFrm-Ha-bister", "WinFrm-Ha-bister\WinFrm-Ha-bister.csproj", "{9CECC86E-F6F2-4E9E-9B23-3B956DE39736}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinFrm-Ha-bisterLX", "WinFrm-Ha-bisterLX\WinFrm-Ha-bisterLX.csproj", "{D5258C0D-6497-4614-A1E9-FDC96E583EF6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinFrm-Ha-BXS", "WinFrm-ha-BXS\WinFrm-Ha-BXS.csproj", "{7EEE2ECF-40AB-4752-9142-6DE9B0AEAE2D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinFrm-Ha-DLB", "WinFrm-Ha-DLB\WinFrm-Ha-DLB.csproj", "{E9F15B3D-3215-44F8-965D-24EC77BC808A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinFrm-Ha-PCB", "WinFrm-Ha-PCB\WinFrm-Ha-PCB.csproj", "{D0777097-2C31-4DEA-8866-D96181184A48}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinFrm-Ha-CarSB", "WinFrm-Ha-CarSB\WinFrm-Ha-CarSB.csproj", "{09129456-FC67-458D-B64D-9D0B22F4B3A7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9CECC86E-F6F2-4E9E-9B23-3B956DE39736}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9CECC86E-F6F2-4E9E-9B23-3B956DE39736}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9CECC86E-F6F2-4E9E-9B23-3B956DE39736}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9CECC86E-F6F2-4E9E-9B23-3B956DE39736}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D5258C0D-6497-4614-A1E9-FDC96E583EF6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5258C0D-6497-4614-A1E9-FDC96E583EF6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5258C0D-6497-4614-A1E9-FDC96E583EF6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5258C0D-6497-4614-A1E9-FDC96E583EF6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7EEE2ECF-40AB-4752-9142-6DE9B0AEAE2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7EEE2ECF-40AB-4752-9142-6DE9B0AEAE2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7EEE2ECF-40AB-4752-9142-6DE9B0AEAE2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7EEE2ECF-40AB-4752-9142-6DE9B0AEAE2D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E9F15B3D-3215-44F8-965D-24EC77BC808A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E9F15B3D-3215-44F8-965D-24EC77BC808A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E9F15B3D-3215-44F8-965D-24EC77BC808A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E9F15B3D-3215-44F8-965D-24EC77BC808A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D0777097-2C31-4DEA-8866-D96181184A48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0777097-2C31-4DEA-8866-D96181184A48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0777097-2C31-4DEA-8866-D96181184A48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0777097-2C31-4DEA-8866-D96181184A48}.Release|Any CPU.Build.0 = Release|Any CPU
+		{09129456-FC67-458D-B64D-9D0B22F4B3A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09129456-FC67-458D-B64D-9D0B22F4B3A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09129456-FC67-458D-B64D-9D0B22F4B3A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09129456-FC67-458D-B64D-9D0B22F4B3A7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7B7EC904-3869-45F9-8495-30CFE0385AB0}
+	EndGlobalSection
+EndGlobal
