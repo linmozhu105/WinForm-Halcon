@@ -15,6 +15,8 @@ C# WinForm + HALCON 24.05 机器视觉检测合集：一个解决方案里放了
 | **WinFrm-Ha-PCB** | PCB 针脚数量核验（上下各 14 脚） | 形状模板匹配定位 + 上下带状 ROI 计数 | `find_shape_model`、`gen_rectangle2`、`reduce_domain`、`select_shape` | `HImage` / `HShapeModel` |
 | **WinFrm-Ha-CarSB** | 车牌定位与字符识别 | 文本方向校正 + HSV 定位 + 字符分割排序 + MLP 识别 | `text_line_orientation`、`rotate_image`、`binary_threshold`、`sort_region`、`do_ocr_multi_class_mlp` | `HImage` / `HOCRMlp` |
 
+> **在建工程**：`WinFrm-Ha-YWJC`（目录 `WinFrm-Ha-YW`）已建好第二代窗体骨架（`HSmartWindowControl` × 2 + 日志 + 数据表格 + 工具栏）并加入解决方案，算法尚未实现，`Form1.cs` 目前只有构造函数。纳入仓库是为了保证 `.sln` 能完整加载，不做功能承诺。
+
 六个工程的界面由同一套模板复制而来（菜单栏 / 工具栏 / 状态栏 / 左右两个显示窗口 / 日志 / 数据表格），差别在算法内核与显示控件的代次：
 
 - **第一代**（bister、bisterLX、BXS、DLB）：`HWindowControl` + 手算 `set_part` + `HOperatorSet` 过程式调用；
@@ -122,6 +124,7 @@ WinFrm-ha-BXS/                    保险丝颜色识别
 WinFrm-Ha-DLB/                    灰度形态学 + 动态阈值
 WinFrm-Ha-PCB/                    PCB 针脚检测
 WinFrm-Ha-CarSB/                  车牌识别
+WinFrm-Ha-YW/                     在建：窗体骨架（工程名 WinFrm-Ha-YWJC，算法待实现）
 ```
 
 每个工程内部的 `Form1.Designer.cs`、`Form1.resx`、`Program.cs`、`Properties/` 均为 VS 自动生成文件。
