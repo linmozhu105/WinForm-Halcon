@@ -4,7 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace WinFrm_Ha_YW
+namespace WinFrm_Ha_YWJC
 {
     internal static class Program
     {
